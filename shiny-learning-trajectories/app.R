@@ -199,7 +199,7 @@ ui <- fluidPage(
   ),
   p("🏛", tags$em("️ No rights can be derived from the information contained in this app.
   More information can be found on the official ", tags$a(href = "https://datanose.nl/#program[SMA_PS]/trajectories", "learning trajectories"), "page.
-  For questions about the BDS learning trajectories or this app, please contact Alexander Savi, the BDS learning trajectories coordinator."), style = "width: 750px; word-wrap: break-word;"),
+  For questions about the BDS learning trajectories or this app, please contact Abe Hofman, the BDS learning trajectories coordinator."), style = "width: 750px; word-wrap: break-word;"),
   tags$script(HTML("
     $(document).ready(function() {
       $('#theme_toggle').on('click', function() {
