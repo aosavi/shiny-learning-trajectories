@@ -62,4 +62,4 @@ To update the app:
 
 No rights can be derived from the information contained in this app. See the official
 [learning trajectories](https://datanose.nl/#program[SMA_PS]/trajectories) page.
-Questions: Alexander Savi, BDS learning trajectories coordinator.
+Questions: Abe Hofman, BDS learning trajectories coordinator.
